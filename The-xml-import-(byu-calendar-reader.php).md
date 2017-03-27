@@ -7,6 +7,7 @@ Options array (lines 49-119)
 Import (lines 122-353)
 
 - Here is where the tables are set in the database and the information is loaded.
+
 ** As you look at the imports you will notice that it will only load the first tag and first department Id, this is because the CMPS office does not use the parent category or tags, if someone wants to change this please feel free to send a pull request and update this.
 
 Database Management (Lines 355-410)
